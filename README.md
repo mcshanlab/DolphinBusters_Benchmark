@@ -8,7 +8,7 @@ The Lipid–Protein Poses (LiPP) Benchmark is an open-source resource for evalua
 
 Key functions of this repository:
 
-- LiPP dataset: High-quality protein-lipid structure benchmarking datasets. 
+- LiPP dataset: High-quality protein-lipid structure benchmarking datasets for non-annular (i.e., buried) interactions. 
 - Code for reproducing the publication results
 
 LiPP datasets are a subset of the BioDolphin dataset, a comprehensive protein-lipid structural dataset. Check out: https://biodolphin.chemistry.gatech.edu/
@@ -19,12 +19,18 @@ The LiPP benchmark datasets are located in the `data/` directory with the follow
 
 ### CSV Files
 
-- **LiPP_csvfiles/**: Directory containing IDs(BioDolphin IDs) with their metadata of the LiPP dataset:
+- **LiPP_csvfiles/**: Directory containing IDs (BioDolphin IDs) with their metadata of the LiPP dataset:
     - `general_set.csv`: LiPP General set for benchmarking
     - `test_set.csv`: LiPP Test set for benchmarking (A subset of the general set with untrained data)
     - `example_set.csv`: Small example dataset for testing the workflows
 
 ### PDB Structures of the LiPP dataset
+
+LiPP_structures - contains non-annular (buried) lipid-protein interactions
+
+annular_structures - contains annualar (surface) lipid-protein interactions
+
+Subfolders:
 
 - `pdb_structures_complex/`: Contains pdb files of the native protein-lipid complex (named as BioDolphinID.pdb)
 - `pdb_structures_split/`: contains directories named as BioDolphin IDs. Each directory contains the split structures (separating protein and lipid)  from the complex structures in `pdb_structures_complex/`.
